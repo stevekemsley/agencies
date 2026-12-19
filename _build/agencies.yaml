@@ -1,0 +1,1439 @@
+# Outside agencies for children and families in Gloucestershire: the master list.
+# The Word document and the spreadsheet are built from this file (see README.md).
+# Change this file, never the built documents.
+#
+# status:  checked  = read on the organisation's own page on the date in `checked`
+#          search   = found in search results (several sources agree) but not read on the page
+#          conflict = sources disagree; check before relying on it (the note says what differs)
+# level:   1 Universal, 2 Additional / early help, 3 Intensive / targeted, 4 Specialist / statutory
+#          (Gloucestershire Levels of Intervention; the 2025 guide is linked in `meta`)
+# refer:   who can make contact: school, family, child, gp, professional
+# lead:    who in school would usually make the contact
+
+meta:
+  title: Outside agencies for children and families in Gloucestershire
+  school: Churchdown Village Junior School
+  area_note: Churchdown is in Tewkesbury Borough. Local services are listed under Cheltenham and Tewkesbury where the county splits by area.
+  levels_guide: https://www.gloucestershire.gov.uk/gscp/professional-resources
+  levels:
+    1: Universal - needs met by school, GP and open-access services
+    2: Additional - early help; one or two extra services, usually with a My Plan
+    3: Intensive - several needs; a coordinated multi-agency plan (My Plan+ / targeted support)
+    4: "Specialist - statutory: child in need, child protection, children in care"
+  last_full_check: 2026-12-08
+
+groups:
+  - id: safeguarding
+    name: Safeguarding and emergencies
+    blurb: Harm or risk of harm to a child, concerns about adults who work with children, radicalisation. Always tell the DSL first unless a child is in immediate danger.
+  - id: early-help
+    name: Early help and family support
+    blurb: Families who need extra support before things reach crisis point. Family Hubs, parenting, carers, kinship families.
+  - id: mental-health
+    name: Emotional wellbeing and mental health
+    blurb: Worry, low mood, anxiety, self-harm, trauma. From school-based support through to specialist NHS services.
+  - id: send
+    name: SEND, learning and development
+    blurb: Advice and assessment for special educational needs and disabilities, EHCPs, autism and ADHD, medical needs.
+  - id: health
+    name: Health
+    blurb: School nursing, speech and language, occupational therapy and physiotherapy.
+  - id: inclusion
+    name: Attendance, inclusion and children in care
+    blurb: Attendance and exclusion advice, whole-school wellbeing, children in care and previously in care.
+  - id: domestic-abuse
+    name: Domestic abuse and sexual violence
+    blurb: Children living with domestic abuse, and support after sexual violence.
+  - id: bereavement
+    name: Bereavement and loss
+    blurb: A child or family facing the death of someone close.
+  - id: money-housing
+    name: Money, food and housing
+    blurb: Crisis payments, food, holiday clubs, debt and benefit advice, homelessness.
+  - id: national
+    name: National helplines
+    blurb: Free national lines staff and families can use at any time.
+
+agencies:
+
+# ---------------------------------------------------------------- safeguarding
+  - id: emergency-999
+    name: Police / ambulance - emergency
+    group: safeguarding
+    level: 4
+    what: A child is in immediate danger or a crime is happening now.
+    ages: All
+    refer: [school, family, child]
+    lead: Anyone - then tell the DSL straight away
+    how: Call 999. For non-emergency police matters call 101.
+    phones:
+      - {label: Emergency, number: "999"}
+      - {label: Police non-emergency, number: "101"}
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/contact-children-and-families-services
+
+  - id: front-door
+    name: Children and Families Front Door (MASH, formerly the Children's Helpdesk)
+    group: safeguarding
+    level: 4
+    what: The single front door to children's social care and early help. New concerns that a child is being harmed, or is at risk of harm, go here. Includes the Multi-Agency Safeguarding Hub (MASH).
+    ages: 0-18
+    refer: [school, family, child, professional]
+    lead: DSL
+    how: >
+      Professionals complete the Multi-Agency Request Form (MARF) online. Phone for
+      immediate-harm concerns (option 3). Families can ring for advice (option 2).
+      If the child already has a social worker, contact the social worker instead.
+    phones:
+      - {label: Front Door, number: "01452 426565"}
+    hours: Mon-Fri 9am-5pm
+    web: https://forms.gloucestershire.gov.uk/RequestSupport_Childrens_EarlyHelp
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/contact-children-and-families-services
+    note: The council page no longer uses the name Children's Helpdesk; staff may still know it by that name.
+
+  - id: professional-advice-line
+    name: Professional Advice Line (children's social care and early help)
+    group: safeguarding
+    level: 2
+    what: Advice for professionals on thresholds - whether a concern needs early help or social care, whether a MARF is needed, and help with My Plans. Replaced the old community social worker, ECHO and FIS advice lines.
+    ages: 0-18
+    refer: [school, professional]
+    lead: DSL
+    how: Phone for a consultation. For children who do not already have a social care service.
+    phones:
+      - {label: Advice line, number: "01452 427070"}
+    hours: Mon-Fri 8.30am-4.30pm
+    family: false
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/contact-children-and-families-services
+
+  - id: edt
+    name: Emergency Duty Team (out of hours social care)
+    group: safeguarding
+    level: 4
+    what: Children's social care outside office hours, only for situations that cannot safely wait until the next working day.
+    ages: 0-18
+    refer: [school, family, professional]
+    lead: DSL
+    how: Phone. Use the professional line from school.
+    phones:
+      - {label: Professionals, number: "01452 614194"}
+      - {label: Public, number: "01452 614758"}
+    hours: Evenings, weekends and bank holidays (5pm-9am on weekdays)
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/contact-children-and-families-services
+
+  - id: lado
+    name: LADO - Allegations Management Service
+    group: safeguarding
+    level: 4
+    what: Allegations or concerns that an adult who works or volunteers with children has harmed a child, committed an offence against a child, or behaved in a way that suggests they may pose a risk.
+    ages: 0-18
+    refer: [school, professional]
+    lead: Headteacher (chair of governors if the concern is about the headteacher)
+    how: >
+      Contact immediately if the concern seems to meet the threshold. Advice request
+      form online, or the referral form returned by email. The LADO aims to respond
+      within 24 hours. Child-on-child concerns go to the Front Door, not the LADO.
+    phones:
+      - {label: Allegations management, number: "01452 426994"}
+    email: amadmin@gloucestershire.gov.uk
+    hours: Mon-Fri 9am-5pm
+    web: https://gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/allegations-management
+    family: false
+    status: checked
+    checked: 2026-12-08
+    source: https://gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/allegations-management
+
+  - id: prevent
+    name: Prevent - Gloucestershire Police Prevent Team
+    group: safeguarding
+    level: 3
+    what: Concern that a child or adult is being drawn into extremism or terrorism. The police assess and may refer on to the county's Channel panel.
+    ages: All
+    refer: [school, family, professional]
+    lead: DSL
+    how: Raise it with the DSL, who emails the Prevent team or completes the police Prevent referral form. In an emergency call 999.
+    phones:
+      - {label: Anti-terrorist hotline, number: "0800 789 321"}
+    email: Prevent@gloucestershire.police.uk
+    web: https://www.gloucestershire.police.uk/advice/advice-and-information/t/prevent/prevent/alpha/prevent-referral/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/your-community/emergencies-and-your-safety/gloucestershire-prevent/useful-contacts-police-prevent-team
+
+  - id: operation-encompass
+    name: Operation Encompass
+    group: safeguarding
+    level: 3
+    what: Police tell the school, usually before the next school day, when a pupil has been involved in or witnessed a domestic abuse incident, so staff can support the child that day. A notification is not a referral and does not replace one.
+    ages: School age
+    refer: []
+    lead: DSL (receives the notification)
+    how: Nothing to apply for - the police contact the school's key adult. Make sure the school's contacts with the police are up to date.
+    phones:
+      - {label: Teachers' advice line (Mon-Fri 8am-1pm), number: "0204 513 9990"}
+    web: https://www.gloucestershire.gov.uk/gscp/professional-resources/domestic-abuse/operation-encompass
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/gscp/professional-resources/domestic-abuse/operation-encompass
+
+  - id: ceop
+    name: CEOP - online child sexual abuse reporting
+    group: safeguarding
+    level: 4
+    what: Report online sexual abuse or grooming of a child (National Crime Agency). Children, parents and staff can report.
+    ages: All
+    refer: [school, family, child]
+    lead: DSL
+    how: Report online through the CEOP Safety Centre. If a child is in immediate danger call 999.
+    web: https://www.ceop.police.uk/Safety-Centre/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.ceop.police.uk/Safety-Centre/
+
+# ---------------------------------------------------------------- early help
+  - id: family-hubs
+    name: Family Hubs - Cheltenham and Tewkesbury (Aspire Foundation)
+    group: early-help
+    level: 2
+    what: Open-access family support for 0-19s (up to 25 with SEND) - parenting help, groups, advice, youth provision and the route to crisis support. The Tewkesbury centre is run by the Aspire Foundation.
+    ages: 0-19 (25 with SEND)
+    refer: [school, family, professional]
+    lead: DSL / family support lead
+    how: Families can drop in or email. Professionals can signpost families or request early help through the MARF.
+    email: admin@aspirefoundation.org.uk
+    address: York Road, Priors Park, Tewkesbury GL20 5HU
+    web: https://gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/gloucestershires-family-hubs/cheltenham-and-tewkesbury/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/gloucestershires-family-hubs/get-in-touch
+    note: No phone number found for the Tewkesbury centre. County Family Hubs enquiries - ChildrenandFamiliesHubAdmin@gloucestershire.gov.uk.
+
+  - id: early-help-request
+    name: Early help - request for support (MARF)
+    group: early-help
+    level: 2
+    what: Targeted early help for a family whose needs are more than school and universal services can meet - family support workers, family meetings, help to build a My Plan+. The county's new Family Help teams are due during 2026.
+    ages: 0-18
+    refer: [school, professional]
+    lead: DSL
+    how: Talk to the family and get consent, then submit the MARF online. Ring the Professional Advice Line first if unsure whether it is early help or social care.
+    phones:
+      - {label: Professional Advice Line, number: "01452 427070"}
+    web: https://forms.gloucestershire.gov.uk/RequestSupport_Childrens_EarlyHelp
+    family: false
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/contact-children-and-families-services
+
+  - id: fis
+    name: Family Information Service and GlosFamilies Directory (Local Offer)
+    group: early-help
+    level: 1
+    what: Information and signposting for families - childcare, activities, support services, and referrals to parenting programmes (Triple P, Solihull, Webster-Stratton and others). The GlosFamilies Directory also holds the SEND Local Offer.
+    ages: 0-19 (25 with SEND)
+    refer: [family, school, professional]
+    lead: Any staff (signpost)
+    how: Search the directory or email the Family Information Service.
+    email: familyinfo@gloucestershire.gov.uk
+    web: https://www.glosfamiliesdirectory.org.uk
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/family-information-service-fis
+    note: Older sources give a phone number (01452 427362 / 0800 542 0202); the council page now lists email only.
+
+  - id: young-carers
+    name: Gloucestershire Young Carers
+    group: early-help
+    level: 2
+    what: Support for children who look after someone at home - a parent or sibling with illness, disability, mental health or substance misuse. Groups, one-to-one support, school awareness.
+    ages: 8-15 (young carers), 16-24 (young adult carers)
+    refer: [school, family, child, gp, professional]
+    lead: DSL / pastoral lead
+    how: Online referral form on the website. Anyone can refer, including the family.
+    phones:
+      - {label: Office, number: "01452 733060"}
+    email: mail@glosyoungcarers.org.uk
+    web: https://www.glosyoungcarers.org.uk/get-involved/refer-a-young-carer/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.glosyoungcarers.org.uk
+
+  - id: kinship
+    name: Kinship Support Team and Kinship Local Offer
+    group: early-help
+    level: 3
+    what: Support for children living with grandparents, other relatives or friends, including special guardianship - support groups, training, financial and education advice. Local groups meet in Cheltenham and Gloucester.
+    ages: 0-18
+    refer: [family, professional]
+    lead: DSL / designated teacher
+    how: See the Kinship Local Offer. For education advice, the Virtual School also advises on children in kinship care.
+    web: https://www.gloucestershire.gov.uk/media/gygafcjp/kinship-local-offer-2025-26.pdf
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/media/gygafcjp/kinship-local-offer-2025-26.pdf
+    note: National charity Kinship (advice line 0300 123 7015) also supports kinship carers.
+
+# ---------------------------------------------------------------- mental health
+  - id: ymm
+    name: Young Minds Matter (school Mental Health Support Team)
+    group: mental-health
+    level: 2
+    what: NHS mental health support team working with schools - short, goal-based support for mild to moderate difficulties such as worry, anxiety and low mood, plus whole-school work. Not counselling.
+    ages: Up to 18 (in schools that have a YMM team)
+    refer: [school]
+    lead: Mental health lead / SENCo
+    how: Through the school's link YMM practitioner. Check whether the school is covered.
+    web: https://www.ghc.nhs.uk/our-teams-and-services/cyp-glos/young-minds-matter
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.ghc.nhs.uk/our-teams-and-services/cyp-glos/young-minds-matter
+    note: The NHS trust's website (ghc.nhs.uk) could not be opened from this computer (certificate error), so check this entry by hand.
+
+  - id: oymg
+    name: On Your Mind Glos
+    group: mental-health
+    level: 1
+    what: The county's NHS mental health support finder - answer a few questions and it suggests the right local help. Also lists live chat services. Good first stop for families.
+    ages: 0-25
+    refer: [family, child, school]
+    lead: Any staff (signpost)
+    how: Use the website, or the anonymous text-bot from a UK mobile.
+    phones:
+      - {label: Text-bot, number: "07984 404388"}
+    web: https://www.onyourmindglos.nhs.uk
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.onyourmindglos.nhs.uk
+
+  - id: camhs
+    name: CAMHS - children and young people's mental health (Gloucestershire Health and Care)
+    group: mental-health
+    level: 4
+    what: Specialist NHS mental health service for more severe or complex difficulties.
+    ages: Up to 18, registered with a Gloucestershire GP
+    refer: [professional, gp, school]
+    lead: SENCo / DSL (with family consent)
+    how: Professionals refer online. Families use On Your Mind Glos to find the right route. Consent of the child is needed.
+    web: https://www.ghc.nhs.uk/our-teams-and-services/cyp-glos/camhs/
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.ghc.nhs.uk/our-teams-and-services/cyp-glos/camhs/
+    note: The NHS trust's website (ghc.nhs.uk) could not be opened from this computer (certificate error), so check this entry by hand.
+
+  - id: crisis-line
+    name: NHS mental health crisis line (24/7)
+    group: mental-health
+    level: 4
+    what: Urgent mental health help, day and night. Older sources say the crisis team covers age 11 and over; for under-11s contact the GP, or 111 / 999 out of hours.
+    ages: 11+ (under 11 - GP or 111)
+    refer: [family, child, school]
+    lead: Any staff in an emergency; tell the DSL
+    how: Call NHS 111 and choose option 2 (mental health). If there is immediate danger to life call 999.
+    phones:
+      - {label: NHS 111 (option 2), number: "111"}
+      - {label: Gloucestershire crisis team, number: "0800 169 0398"}
+    hours: 24/7
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.ghc.nhs.uk/crisis/
+    note: 111 option 2 is the national route. The local 0800 number and the age limit come from older county signposting sheets; check them on the NHS trust site.
+
+  - id: talkwell
+    name: Let's Talk Well (formerly TIC+)
+    group: mental-health
+    level: 2
+    what: Free counselling for children, young people and their families, face to face at school or nearby. Online counselling is not offered to primary-age children. Also runs evening chat (Talk Well Chat, 9-21, Sun-Thu 5-9pm).
+    ages: 9-25 (some sources say 9-21)
+    refer: [family, child, professional]
+    lead: Mental health lead / DSL
+    how: Referral form on the website. The child needs to agree to the referral.
+    phones:
+      - {label: Office, number: "01594 372777"}
+    web: https://www.talkwell.org.uk
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.talkwell.org.uk
+    note: Their website could not be opened from this computer (certificate error). Sources differ on age range (9-25 or 9-21), email address and whether professionals can refer.
+
+  - id: young-glos
+    name: Young Gloucestershire
+    group: mental-health
+    level: 2
+    what: Youth charity - mental health support including Bounce (self-harm support) and youth programmes. Mostly secondary age and older; useful for siblings and at transition.
+    ages: Mainly 11-25
+    refer: [family, child, professional]
+    lead: Mental health lead
+    how: Referrals only through the Access Services page of their website.
+    web: https://www.youngglos.org.uk
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.youngglos.org.uk/young-people/mental-health
+
+# ---------------------------------------------------------------- SEND
+  - id: ats
+    name: Advisory Teaching Service (ATS), part of STEPS
+    group: send
+    level: 2
+    what: Specialist teachers who advise schools on communication and interaction (including autism), cognition and learning, SEMH, physical needs, and hearing, vision and multi-sensory impairment.
+    ages: School age
+    refer: [school]
+    lead: SENCo
+    how: >
+      Complete the ATS request for involvement form with parental consent and return it
+      to the local base. Check the involvement criteria first. Hearing, vision and
+      multi-sensory referrals usually start from health.
+    phones:
+      - {label: STEPS, number: "01452 426955"}
+    email: STEPS@gloucestershire.gov.uk
+    web: https://www.gloucestershire.gov.uk/education-and-learning/advisory-teaching-service-ats/requesting-support-from-ats
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/education-and-learning/specialist-teaching-and-educational-psychology-steps
+
+  - id: eps
+    name: Educational Psychology Service (EPS), part of STEPS
+    group: send
+    level: 3
+    what: Educational psychologists working through consultation with school and family; statutory advice for EHC needs assessments; support after critical incidents and traumatic events; training such as ELSA.
+    ages: 0-25
+    refer: [school]
+    lead: SENCo
+    how: Through the school's named visiting EP. Parents ask the school.
+    phones:
+      - {label: STEPS, number: "01452 426955"}
+    email: STEPS@gloucestershire.gov.uk
+    web: https://gloucestershire.gov.uk/education-and-learning/educational-psychology-service-eps
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/education-and-learning/specialist-teaching-and-educational-psychology-steps
+
+  - id: sendiass
+    name: SENDIASS Gloucestershire
+    group: send
+    level: 1
+    what: Free, impartial, confidential advice for parents, carers and young people on SEND - school support, EHC needs assessments, plans, exclusions and appeals.
+    ages: 0-25
+    refer: [family, child]
+    lead: SENCo (signpost families)
+    how: Families ring the freephone helpline or email. 24-hour answerphone for call-backs.
+    phones:
+      - {label: Freephone, number: "0800 158 3603"}
+    hours: Mon-Fri 9am-5pm
+    email: sendiass@gloucestershire.gov.uk
+    web: https://www.sendiassglos.org.uk
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/schoolsnet/your-pupils/special-educational-needs-and-disabilities-send/sencospot/senco-toolkit/sendiass-gloucestershire
+
+  - id: gpcf
+    name: Gloucestershire Parent Carer Forum
+    group: send
+    level: 1
+    what: Peer support and a voice for parent carers of children with SEND - 'Listen to Me' coffee mornings across the county, a SEND information fair, and a Facebook group for parent carers.
+    ages: Parents of children 0-25
+    refer: [family]
+    lead: SENCo (signpost families)
+    how: Families join for free through the website, or call or text.
+    phones:
+      - {label: Call or text, number: "07494 704564"}
+    web: https://www.glosparentcarerforum.org.uk
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/media/kyvkm2n3/useful-contacts.pdf
+    note: A 2023 source gives a different number (07572 986353). The website address comes from a school document and was not opened.
+
+  - id: ehcp-casework
+    name: EHCP casework team (SEND statutory service)
+    group: send
+    level: 4
+    what: Education, Health and Care needs assessments, EHC plans, annual reviews and phase transfer.
+    ages: 0-25
+    refer: [school, family]
+    lead: SENCo
+    how: Request an EHC needs assessment through the council's process. General enquiries by email.
+    phones:
+      - {label: Casework team, number: "01452 426922"}
+    email: sengenenq@gloucestershire.gov.uk
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/education-and-learning/families-in-partnership-newsletters/families-in-partnership-newsletter-december-2025/transferring-between-key-stages-of-education-if-your-child-has-an-education-health-and-care-plan-ehcp
+    note: A transfer leaflet gives 01452 324068. Email addresses date from 2023 (annual reviews - EHCPAR@gloucestershire.gov.uk). The EHCP pathway is being redesigned.
+
+  - id: caaas
+    name: Children's Autism and ADHD Assessment Service (CAAAS)
+    group: send
+    level: 3
+    what: NHS assessment for autism and ADHD. For under-11s it brought together the old autism assessment service (SCAAS), the CAMHS neurodiversity team and the under-11 ADHD clinic.
+    ages: 0-18
+    refer: [school, professional, gp]
+    lead: SENCo (with family consent)
+    how: Any health, education or social care professional who knows the child well can refer. No ATS or EP report is needed. Only a GP can refer to a Right to Choose provider. Waits are long.
+    web: https://www.gloucestershire.gov.uk/schoolsnet/your-pupils/special-educational-needs-and-disabilities-send/autism-and-adhd-assessments-for-children-and-young-people/
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/schoolsnet/your-pupils/special-educational-needs-and-disabilities-send/autism-and-adhd-assessments-for-children-and-young-people/
+
+  - id: disabled-childrens-team
+    name: Disabled Children's Team (formerly DCYPS)
+    group: send
+    level: 4
+    what: Specialist social work for children whose disability or additional needs are particularly complex, including short breaks. Most children with SEND are supported by early help instead.
+    ages: 0-18
+    refer: [school, family, professional]
+    lead: DSL / SENCo
+    how: Through the Front Door - complete the MARF.
+    web: https://www.gloucestershire.gov.uk/education-and-learning/special-educational-needs-and-disability-send-including-autism/gloucestershire-county-councils-disabled-children-and-young-peoples-service-dcyps-eligibility-criteria
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/education-and-learning/families-in-partnership-newsletters/families-in-partnership-newsletter-october-2024/update-on-the-disabled-children-s-team-dct-formerly-known-as-the-disabled-children-and-young-people-s-service-dcyps/
+
+  - id: ghes
+    name: Gloucestershire Hospital Education Service (GHES)
+    group: send
+    level: 3
+    what: Education for pupils who cannot attend school for medical reasons - hospital school rooms and outreach teaching. Pupils stay on their school's roll.
+    ages: Reception to Year 11
+    refer: [school, professional]
+    lead: SENCo / headteacher
+    how: A medical professional treating a diagnosed illness can refer directly. Otherwise the school makes a Section 19 referral to the council.
+    web: https://www.gloucestershire.gov.uk/ghes/
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/schoolsnet/your-pupils/pupils-with-health-needs
+
+# ---------------------------------------------------------------- health
+  - id: school-nursing
+    name: School nursing and ParentChat
+    group: health
+    level: 1
+    what: Health advice for school-age children - sleep, toileting, continence, behaviour, healthy weight, emotional health, health needs in school. ParentChat lets parents text a school nurse.
+    ages: 5-19
+    refer: [family, school, professional]
+    lead: Any staff (signpost); SENCo / DSL for referrals
+    how: Parents text ParentChat. Professionals use the school nurse referral form.
+    phones:
+      - {label: ParentChat (text), number: "07312 263059"}
+      - {label: "ChatHealth, ages 11-19 (text)", number: "07507 333351"}
+    hours: Mon-Fri 9am-4.30pm
+    web: https://www.ghc.nhs.uk/our-teams-and-services/cyp-glos/school-nursing/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/early-years-service/news/parentchat-the-texting-service-for-parents/
+    note: The NHS trust's website (ghc.nhs.uk) could not be opened from this computer (certificate error), so check this entry by hand.
+
+  - id: slt
+    name: Children's Speech and Language Therapy
+    group: health
+    level: 2
+    what: NHS assessment and therapy for speech, language, communication and eating and drinking difficulties. Advises schools on targets and programmes.
+    ages: 0-18
+    refer: [school, family, professional]
+    lead: SENCo
+    how: The shared online children's health services referral form. Try the service's toolkit first.
+    web: https://forms.ghc.nhs.uk/chs-form/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://ghc.nhs.uk/our-teams-and-services/childrens-slt
+    note: The NHS trust's website (ghc.nhs.uk) could not be opened from this computer (certificate error), so check this entry by hand.
+
+  - id: ot
+    name: Children's Occupational Therapy
+    group: health
+    level: 2
+    what: Help for children with significant difficulty in everyday activities - dressing, eating, handwriting and self-care - beyond what is expected for their age.
+    ages: 0-18
+    refer: [school, family, professional]
+    lead: SENCo
+    how: Online referral form, saying what has already been tried. If OT ended less than 3 months ago, email ChildrenOTReferrals@ghc.nhs.uk instead.
+    web: https://www.ghc.nhs.uk/our-teams-and-services/childrens-occupational-therapy/childrens-ot-referral-form/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.ghc.nhs.uk/our-teams-and-services/childrens-occupational-therapy/
+    note: The NHS trust's website (ghc.nhs.uk) could not be opened from this computer (certificate error), so check this entry by hand.
+
+  - id: physio
+    name: Children's Physiotherapy
+    group: health
+    level: 2
+    what: Physiotherapy for children and young people with movement and physical difficulties.
+    ages: Up to 19, in full-time education, registered with a Gloucestershire GP
+    refer: [school, family, professional]
+    lead: SENCo
+    how: Referral form linked from the physiotherapy page.
+    phones:
+      - {label: Physiotherapy, number: "0300 421 6195"}
+    hours: Mon-Fri 8.30am-4.30pm
+    web: https://www.ghc.nhs.uk/our-teams-and-services/childrens-physiotherapy/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.ghc.nhs.uk/our-teams-and-services/childrens-physiotherapy/
+    note: The NHS trust's website (ghc.nhs.uk) could not be opened from this computer (certificate error), so check this entry by hand.
+
+# ---------------------------------------------------------------- inclusion
+  - id: eis-attendance
+    name: Education Inclusion Service - attendance
+    group: inclusion
+    level: 2
+    what: Advice on attendance, including emotionally based barriers to attendance, legal intervention and children missing education. Schools also have a linked Inclusion Officer.
+    ages: School age
+    refer: [school]
+    lead: Attendance lead / headteacher
+    how: Try the Schoolsnet attendance pages first, then ring or email. Children with an EHCP go to the EHCP service; children in care go to the Virtual School.
+    phones:
+      - {label: Attendance line, number: "01452 427274"}
+    email: attendance@gloucestershire.gov.uk
+    web: https://www.gloucestershire.gov.uk/schoolsnet/your-pupils/attendance/
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/media/3erex55g/2026-summer-anm-introduction.pdf
+    note: Inclusion team (to find your Inclusion Officer) - InclusionTeamed@gloucestershire.gov.uk.
+
+  - id: ghll
+    name: Gloucestershire Healthy Living and Learning (GHLL)
+    group: inclusion
+    level: 1
+    what: Whole-school health and wellbeing support - the Healthy Schools review, Mental Health Champions award, PSHE/RSHE resources, an A-Z directory of services.
+    ages: School age
+    refer: [school]
+    lead: PSHE / wellbeing lead
+    how: Email to find your Leading Teacher.
+    email: ghll@gloucestershire.gov.uk
+    web: https://www.ghll.org.uk
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.ghll.org.uk/contact/
+
+  - id: virtual-school
+    name: Gloucestershire Virtual School
+    group: inclusion
+    level: 4
+    what: Champions the education of children in care, and gives advice for children previously in care, in kinship care, or with a social worker. Personal Education Plans and pupil premium plus.
+    ages: Nursery to 18
+    refer: [school, family, professional]
+    lead: Designated teacher for children in care
+    how: Contact the Virtual School education adviser linked to the school; if you don't know who that is, email the admin inbox.
+    email: virtualschooladmin@gloucestershire.gov.uk
+    web: https://www.gloucestershire.gov.uk/vschool/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/vschool/about-us/who-we-are
+
+# ---------------------------------------------------------------- domestic abuse
+  - id: gdass
+    name: GDASS - Gloucestershire Domestic Abuse Support Service
+    group: domestic-abuse
+    level: 3
+    what: Free, confidential support for adults (16+) experiencing domestic abuse - risk assessment, safety planning, advocacy. The route for a parent who discloses abuse.
+    ages: 16+
+    refer: [family, professional, school]
+    lead: DSL
+    how: The adult can phone, or a professional can refer with their consent. If the child is at risk, also contact the Front Door.
+    phones:
+      - {label: Helpdesk, number: "01452 726570"}
+      - {label: Professionals line, number: "01452 726561"}
+    hours: Mon-Fri 9am-5pm
+    email: support@gdass.org.uk
+    web: https://www.gdass.org.uk
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/domestic-abuse
+    note: The professionals line and email come from an older county page and were not on the page read on the check date.
+
+  - id: street
+    name: STREET - Safe Teenage Relationship Education and Empowerment Team
+    group: domestic-abuse
+    level: 3
+    what: Support for young people who have witnessed domestic abuse, are experiencing abuse in their own relationships, or show harmful relationship behaviours.
+    ages: 13-19
+    refer: [family, child, professional]
+    lead: DSL
+    how: Phone or email a referral.
+    phones:
+      - {label: STREET, number: "01452 228802"}
+    email: streetreferrals@victimsupport.org.uk
+    web: https://ygtglos.org.uk/street/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/domestic-abuse
+    note: For older siblings and at transition; most primary pupils are too young.
+
+  - id: grasac
+    name: GRASAC - Gloucestershire Rape and Sexual Abuse Centre
+    group: domestic-abuse
+    level: 3
+    what: Free, confidential helpline and specialist support for women and girls affected by any form of sexual violence, whether as adults or as children.
+    ages: Women and girls
+    refer: [family, professional]
+    lead: DSL
+    how: Phone the helpline in its opening times.
+    phones:
+      - {label: Helpline, number: "01452 526770"}
+    hours: Mon and Thu 12-2pm; Tue, Wed and Fri 6.30-8.30pm
+    web: https://glosrasac.org
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/sexual-health/sexual-abuse-and-rape-support
+    note: Another county page gives 01452 526779 and the charity register 01452 305421. Any concern that a child is being abused goes to the DSL and the Front Door first.
+
+  - id: hope-house
+    name: Hope House Sexual Assault Referral Centre (SARC)
+    group: domestic-abuse
+    level: 4
+    what: NHS sexual assault referral centre - forensic medical examination, health care and support after rape or sexual assault, for all ages.
+    ages: All
+    refer: [family, professional]
+    lead: DSL (alongside police and the Front Door)
+    how: Phone, any time. Self-referral by appointment.
+    phones:
+      - {label: Hope House (24/7), number: "0300 421 8400"}
+    hours: 24/7 phone
+    web: https://www.hopehouse.nhs.uk
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/sexual-health/sexual-abuse-and-rape-support
+
+# ---------------------------------------------------------------- bereavement
+  - id: cbuk
+    name: Child Bereavement UK (now including Winston's Wish)
+    group: bereavement
+    level: 2
+    what: Support for children and young people up to 25 who are grieving, and for families whose child has died. Helpline, live chat, WhatsApp, and structured support by referral. Winston's Wish, founded in Gloucestershire, merged with Child Bereavement UK in 2026.
+    ages: Up to 25
+    refer: [family, child, school, professional]
+    lead: DSL / pastoral lead
+    how: Anyone can call the helpline. Parents, carers and professionals can refer a child aged 12 or under using the online form; replies within 10 working days.
+    phones:
+      - {label: Helpline, number: "0800 02 888 40"}
+      - {label: Text or WhatsApp (13+), number: "07418 341 800"}
+    hours: Mon-Fri 8am-8pm
+    email: ask@childbereavementuk.org
+    web: https://childbereavementuk.org/making-a-referral
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://childbereavementuk.org/contact-us
+    note: The merger is reported in the news but was not on the charity pages read. The old Winston's Wish helpline (08088 020 021) may still appear on older materials.
+
+  - id: eps-critical-incidents
+    name: Educational psychologists - critical incidents and traumatic events
+    group: bereavement
+    level: 3
+    what: Support for the school after a death or traumatic event affecting the school community - guidance for staff and help planning the response.
+    ages: School age
+    refer: [school]
+    lead: Headteacher
+    how: Contact the school's EP or STEPS straight away.
+    phones:
+      - {label: STEPS, number: "01452 426955"}
+    email: STEPS@gloucestershire.gov.uk
+    web: https://gloucestershire.gov.uk/education-and-learning/educational-psychology-service-eps/information-for-schools-parents-and-professionals/traumatic-events
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://gloucestershire.gov.uk/education-and-learning/educational-psychology-service-eps/information-for-schools-parents-and-professionals/traumatic-events
+
+# ---------------------------------------------------------------- money and housing
+  - id: crf
+    name: Crisis and Resilience Fund (replaced the Household Support Fund)
+    group: money-housing
+    level: 2
+    what: Help for residents in a sudden financial crisis - crisis payments, supermarket food vouchers, energy support, essential household items, help with rent shortfalls. Runs April 2026 to March 2029.
+    ages: Families and residents
+    refer: [family, school, professional]
+    lead: DSL / family support lead
+    how: Through the Family Hubs Crisis and Resilience Fund pages; how support is paid depends on circumstances.
+    web: https://familyhubs.gloucestershire.gov.uk/crisis-resilience-home
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://gloucestershire.gov.uk/health-and-social-care/crisis-and-resilience-fund
+    note: The council page does not say how to apply; the Family Hubs pages hold the details.
+
+  - id: haf
+    name: Holiday Activities and Food programme (HAF)
+    group: money-housing
+    level: 1
+    what: Free holiday clubs with a meal for children who get income-related free school meals, in the Easter, summer and Christmas holidays. Funded to March 2029.
+    ages: Reception to Year 11
+    refer: [family]
+    lead: Office (promote to eligible families)
+    how: Families book online when each round opens.
+    email: HAFParentEnquiries@gloucestershire.gov.uk
+    web: https://gloucestershire.gov.uk/HAF
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://gloucestershire.gov.uk/HAF
+
+  - id: foodbank
+    name: Foodbanks - Tewkesbury, Cheltenham and Gloucester
+    group: money-housing
+    level: 1
+    what: Emergency food parcels through a voucher system. Schools can be referral agencies and issue vouchers.
+    ages: Families
+    refer: [school, professional]
+    lead: DSL / office (if the school is a voucher holder)
+    how: A referral agency (school, Citizens Advice, health visitor, housing team) issues a voucher. Check whether the school holds vouchers.
+    web: https://tewkesbury.foodbank.org.uk
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://tewkesbury.gov.uk/services/council-tax-benefits-and-business-rates/benefits/foodbank-vouchers/
+    note: Also https://cheltenham.foodbank.org.uk
+
+  - id: citizens-advice
+    name: North and West Gloucestershire Citizens Advice
+    group: money-housing
+    level: 1
+    what: Free advice on benefits, debt, housing, employment and consumer problems. Can issue foodbank vouchers. Drop-ins at Tewkesbury Borough Council offices.
+    ages: Adults
+    refer: [family]
+    lead: Any staff (signpost)
+    how: Phone the adviceline or visit a drop-in.
+    phones:
+      - {label: Adviceline, number: "0808 189 6280"}
+    email: info@gloscab.org.uk
+    web: https://www.gloscab.org.uk
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.citizensadvice.org.uk/about-us/contact-us/local-citizens-advice/0014K000009ESzhQAG/
+    note: Other listings give 01452 527202. Tewkesbury drop-ins (council offices) - Mon 12-2pm, Tue and Thu 10am-12.
+
+  - id: tewkesbury-housing
+    name: Tewkesbury Borough Council - Housing Advice
+    group: money-housing
+    level: 2
+    what: Advice for families who are homeless or at risk of losing their home, and emergency accommodation.
+    ages: Families
+    refer: [family, professional]
+    lead: DSL
+    how: Phone or email. Out of hours, for emergency accommodation, call the emergency duty number.
+    phones:
+      - {label: Housing Advice, number: "01684 272212"}
+      - {label: Out of hours emergency, number: "01684 293445"}
+    email: housingadvice@tewkesbury.gov.uk
+    web: https://tewkesbury.gov.uk/services/housing/homelessness-and-housing-options/homeless-advice-and-prevention
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://tewkesbury.gov.uk/services/housing/homelessness-and-housing-options/homeless-advice-and-prevention
+    note: Shelter's national helpline (0808 800 4444) gives urgent housing advice.
+
+# ---------------------------------------------------------------- national
+  - id: nspcc
+    name: NSPCC Helpline
+    group: national
+    level: 2
+    what: Advice for any adult worried about a child, including staff who want a second opinion or to raise a whistleblowing concern. Can refer on to children's services or the police.
+    ages: Adults worried about a child
+    refer: [family, school]
+    lead: Any adult
+    how: Phone or email. You can ask to stay anonymous.
+    phones:
+      - {label: Helpline, number: "0808 800 5000"}
+    email: help@nspcc.org.uk
+    web: https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.nspcc.org.uk/keeping-children-safe/our-services/nspcc-helpline/
+    note: Opening hours differ between NSPCC pages.
+
+  - id: childline
+    name: Childline
+    group: national
+    level: 1
+    what: Free, confidential help for children about anything - by phone, online chat or email. Children don't have to give their name.
+    ages: Up to 19
+    refer: [child]
+    lead: Share with pupils
+    how: Phone or use the website.
+    phones:
+      - {label: Childline, number: "0800 1111"}
+    web: https://www.childline.org.uk
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/children-young-people-and-families/contact-children-and-families-services
+
+  - id: shout
+    name: Shout - crisis text line
+    group: national
+    level: 2
+    what: Free, confidential 24/7 text support for anyone in crisis.
+    ages: All (mainly older children and adults)
+    refer: [child, family]
+    lead: Share with families
+    how: Text SHOUT to 85258.
+    phones:
+      - {label: Text SHOUT, number: "85258"}
+    hours: 24/7
+    web: https://giveusashout.org
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/media/xnvhmhjc/mental-health-signposting-sheet-cyp-updated-sept-22.docx
+
+# ---------------------------------------------------------------- triage
+# The "start here" page. School-specific facts (names of DSLs) are left as blanks to fill in.
+  # ---- Added 2026-12-08 from candidates.md (wider research beyond council sites) ----
+
+  - id: private-fostering
+    name: Private fostering - notify the council (Kinship Support Team)
+    group: safeguarding
+    level: 3
+    what: A child under 16 (18 if disabled) living for 28 days or more with someone who is not a parent or close relative (aunt, uncle, step-parent, grandparent, sibling) is privately fostered. The council must be told, so it can check the child is safe and offer support.
+    ages: 0-16 (0-18 if disabled)
+    refer: [school, family, professional]
+    lead: DSL
+    how: Email the private fostering team. If the parent or carer has not told the council, school must. A safeguarding concern about the child goes to the Front Door as usual.
+    email: pfostering@gloucestershire.gov.uk
+    web: https://www.gloucestershire.gov.uk/fostering/private-fostering
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/fostering/private-fostering
+    note: The council page has errors - the phone number is cut off ("Call 01452") and the email is misspelt (glouvestershire). The address pfostering@gloucestershire.gov.uk appears correctly elsewhere on the page. A council newsletter gives the Kinship Support Team phone as 01452 425320 (search only). Worth telling the council the page is broken.
+
+  - id: child-exploitation
+    name: Child exploitation (criminal or sexual), county lines and children missing from home - Front Door route
+    group: safeguarding
+    level: 4
+    what: Concerns that a child is being exploited (county lines, criminal or sexual exploitation) or keeps going missing. The council's Child Exploitation Team and a daily Harm Outside the Home meeting work on these cases; referrals go through the Front Door.
+    ages: 0-18
+    refer: [school, family, professional]
+    lead: DSL
+    how: A child missing or in danger now - ring 999. Otherwise complete the GSCP CCE/CSE screening tool and send a MARF to the Front Door (01452 426565, option 3 for immediate harm). Information about exploitation can also go to the police on 101, or anonymously through Fearless.
+    phones:
+      - {label: Front Door, number: "01452 426565"}
+      - {label: Police non-emergency, number: "101"}
+    web: https://www.gloucestershire.gov.uk/gscp/professional-resources/child-sexual-abuse/
+    family: false
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/media/pmhbaquv/cce-cse-tool-oct-2023.docx
+    note: The Child Exploitation Team page (council jobs site) describes the team but gives no public contact - schools reach it through the Front Door. The screening tool is dated October 2023; check it is the current version.
+
+  - id: domestic-abuse-helpline
+    name: National Domestic Abuse Helpline (24 hours, Refuge)
+    group: domestic-abuse
+    level: 2
+    what: Free, confidential 24-hour helpline for women experiencing domestic abuse, and for family, friends and professionals calling on their behalf.
+    ages: Adults
+    refer: [family, professional]
+    lead: DSL
+    how: Phone at any time. A child at risk goes to the Front Door; immediate danger 999.
+    phones:
+      - {label: 24-hour helpline, number: "0808 2000 247"}
+    hours: 24 hours, every day
+    web: https://www.nationaldahelpline.org.uk
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/domestic-abuse/national-support
+    note: Copy the wording and status of the Devon and Plymouth entries so the three match (review G6). Men's Advice Line - sources disagree (0808 801 0327 and 0808 802 0300 are both given); use the Plymouth entry's number once checked.
+
+  - id: gloucester-foodbank
+    name: Gloucester Foodbank (covers Churchdown)
+    group: money-housing
+    level: 1
+    what: Emergency food parcels by voucher. Part of the Trussell network. Its area includes Gloucester, Churchdown, Brockworth, Longford and Hardwicke.
+    ages: Families
+    refer: [school, professional]
+    lead: DSL / office (if the school is a voucher holder)
+    how: A referral organisation (school if registered, GP, Citizens Advice, housing team, GL Communities) issues a food voucher.
+    phones:
+      - {label: Foodbank, number: "01452 309 683"}
+    web: https://gloucester.foodbank.org.uk/emergency-food
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://gloucester.foodbank.org.uk/emergency-food
+    note: The foodbank's own page confirms vouchers are needed but shows no phone; the number and the Churchdown coverage come from directory listings. Could be merged into the existing `foodbank` entry instead of a new one.
+
+  - id: gloucester-housing
+    name: Gloucester City Council - homelessness and housing advice
+    group: money-housing
+    level: 2
+    what: Help for families in Gloucester city who are homeless or at risk of losing their home, including emergency accommodation.
+    ages: Families
+    refer: [family, professional]
+    lead: DSL
+    how: Phone (choose the homelessness option) or email. The Gateway reception is closed to the public, so phone first.
+    phones:
+      - {label: Housing, number: "01452 396 396"}
+      - {label: Out of hours emergency, number: "01414 869 655"}
+    email: heretohelp@gloucester.gov.uk
+    web: https://www.gloucester.gov.uk/housing/homelessness/homeless-or-threatened-with-homelessness/
+    family: true
+    status: conflict
+    checked: 2026-12-08
+    source: https://www.gloucester.gov.uk/housing/homelessness/homeless-or-threatened-with-homelessness/
+    note: The out-of-hours number is the one on the council's own page, but it has a Glasgow code and two directories give 01452 614194 (the county's Emergency Duty Team) instead. Ring it once to check before adding. The same page's other contacts are partly out of date (old GDASS number).
+
+  - id: cheltenham-housing
+    name: Cheltenham - Housing Options (Cheltenham Borough Homes, for Cheltenham Borough Council)
+    group: money-housing
+    level: 2
+    what: Help for families in Cheltenham who are homeless or at risk of homelessness, including temporary accommodation.
+    ages: Families
+    refer: [family, professional]
+    lead: DSL
+    how: Phone. Out of hours, ring the council main line for emergency accommodation.
+    phones:
+      - {label: Housing Options, number: "01242 387615"}
+      - {label: Out of hours emergency, number: "0800 408 0000"}
+    hours: Mon-Fri 9am-5pm (from 10am on Wednesdays)
+    web: https://www.cheltenham.gov.uk/homelessness
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.cheltenham.gov.uk/homelessness
+
+  - id: cme
+    name: Children Missing Education (Access to Education Team)
+    group: inclusion
+    level: 3
+    what: Takes referrals for children of school age who are not on a school roll or not receiving education, or whose family's whereabouts are unknown.
+    ages: 5-16
+    refer: [school, professional, family]
+    lead: DSL / Attendance lead
+    how: Complete the CME referral form for schools and email it. A child at risk of harm also goes to the Front Door.
+    phones:
+      - {label: CME team, number: "01452 328774"}
+    email: missingpupils@gloucestershire.gov.uk
+    web: https://www.gloucestershire.gov.uk/education-and-learning/children-missing-education
+    family: false
+    status: checked
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/education-and-learning/children-missing-education
+    note: Search results also give 01452 426015; the council's own page gives 01452 328774.
+
+  - id: ehe
+    name: Elective Home Education (EHE) team
+    group: inclusion
+    level: 2
+    what: The council team for children being educated at home. Schools tell it when a parent deregisters a child, and can ask for advice before that happens.
+    ages: 5-16
+    refer: [school, family]
+    lead: Headteacher / Attendance lead
+    how: Follow the EHE procedure on Schoolsnet and email or phone the team. Parents thinking about it can talk to the parent advisers.
+    phones:
+      - {label: EHE team, number: "01452 427622"}
+    email: ehe@gloucestershire.gov.uk
+    web: https://www.gloucestershire.gov.uk/schoolsnet/your-pupils/elective-home-education
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/media/s3bpv042/ehe-5-min-guide-for-schools-summer-2025.pdf
+    note: The Schoolsnet page loads by script and could not be read; the number and email are from the council's EHE guide and fact sheet in search results.
+
+  - id: garas
+    name: GARAS - Gloucestershire Action for Refugees and Asylum Seekers
+    group: early-help
+    level: 2
+    what: Advice and support for refugees, asylum seekers and some other migrants - casework, English classes (ESOL), and a trauma therapy team (by referral).
+    ages: Families
+    refer: [family, professional]
+    lead: DSL / Family support worker
+    how: Phone or email the office.
+    phones:
+      - {label: Office, number: "01452 550528"}
+    email: admin@garas.org.uk
+    web: https://www.garas.org.uk/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.garas.org.uk/
+    note: Left out - the page gives a named worker's personal email for therapy referrals and a mobile number; use the office line. The county page for unaccompanied asylum-seeking children (Virtual School) has guidance for schools but no contact.
+
+  - id: victim-support
+    name: Victim Support - Gloucestershire
+    group: domestic-abuse
+    level: 2
+    what: Free practical and emotional support for victims of any crime, including children and young people, and support for standard and medium risk stalking.
+    ages: All ages
+    refer: [family, child, professional]
+    lead: DSL
+    how: Phone, or self-refer online.
+    phones:
+      - {label: Victim Support, number: "0808 281 0112"}
+      - {label: Out of hours, number: "0808 168 9111"}
+    web: https://www.victimsupport.org.uk/resources/gloucestershire/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/domestic-abuse-beta/local-support-services-for-victims
+
+  - id: via
+    name: Via - Gloucestershire drug and alcohol service (adults)
+    group: health
+    level: 2
+    what: Free, confidential advice, support and treatment for adults using drugs or alcohol. For a parent, not the child.
+    ages: 18+
+    refer: [family, professional, gp]
+    lead: DSL (signpost)
+    how: The parent phones or self-refers. If a child's safety is affected, follow the safeguarding route as well.
+    phones:
+      - {label: Via, number: "01452 223 014"}
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucester.gov.uk/housing/homelessness/homeless-or-threatened-with-homelessness/
+    note: Number from the city council's contacts list only; Via's own site was not read. Children affected by a parent's drinking can ring Nacoa (national).
+
+  - id: stroud-refuge
+    name: Stroud Women's Refuge (The Beresford Group)
+    group: domestic-abuse
+    level: 3
+    what: The in-county refuge for women, with or without children, escaping domestic abuse. Also community support, courses and children's services.
+    ages: Women and their children
+    refer: [family, professional]
+    lead: DSL
+    how: Phone or email. Usually reached through GDASS or the national helpline.
+    phones:
+      - {label: Refuge office, number: "01453 764 385"}
+    email: office@beresfordgroup.org
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/domestic-abuse-beta/local-support-services-for-victims
+
+  - id: nelson-trust
+    name: Nelson Trust Women's Centre (Gloucester)
+    group: early-help
+    level: 2
+    what: Trauma-informed support for women and their families, especially women with multiple and complex needs.
+    ages: Women (16+) and their families
+    refer: [family, professional]
+    lead: DSL / Family support worker
+    how: Phone the centre, or use the contact details on its website.
+    phones:
+      - {label: Women's Centre, number: "01452 397 690"}
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.gloucestershire.gov.uk/health-and-social-care/public-health/public-health-programmes/domestic-abuse-beta/local-support-services-for-victims
+    note: Address on the council page - Belsize House, 1 Brunswick Square, Gloucester GL1 1UG.
+
+  - id: your-circle
+    name: Your Circle - Gloucestershire community directory
+    group: early-help
+    level: 1
+    what: Online directory of local activities, groups, money and benefits help, and support for unpaid carers, mainly for adults.
+    ages: Adults
+    refer: [family]
+    lead: Any staff (signpost)
+    how: Search the website.
+    web: https://www.yourcircle.org.uk/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.yourcircle.org.uk/
+    note: Low priority - for children's services use the GlosFamilies Directory (already listed).
+
+  - id: nspcc-whistleblowing
+    name: NSPCC Whistleblowing Advice Line
+    group: national
+    level: 4
+    what: Free advice for staff and volunteers worried about how child protection concerns are being dealt with in their own organisation. Can be anonymous. If a child is identified and at serious risk, the NSPCC will refer to children's services.
+    ages: Adults (staff)
+    refer: [school, professional]
+    lead: Any staff
+    how: Phone. Use the school's own whistleblowing policy first where it is safe to.
+    phones:
+      - {label: Whistleblowing Advice Line, number: "0800 028 0285"}
+    hours: Mon-Fri 8am-8pm, Sat-Sun 9am-6pm
+    web: https://www.nspcc.org.uk/keeping-children-safe/reporting-abuse/dedicated-helplines/whistleblowing-advice-line/
+    family: false
+    status: checked
+    checked: 2026-12-08
+    source: https://www.nspcc.org.uk/keeping-children-safe/reporting-abuse/dedicated-helplines/whistleblowing-advice-line/
+    note: The page shows its email address only behind an anti-spam script, so no email is given here.
+
+  - id: missing-people
+    name: Missing People - 116 000 (call, text or chat)
+    group: national
+    level: 3
+    what: Confidential support for anyone missing or thinking of running away, and for families of a missing person. Can pass messages home.
+    ages: All ages
+    refer: [family, child, school, professional]
+    lead: DSL
+    how: A child missing now is reported to the police on 999 first. Families and young people can call or text 116 000, or use online chat.
+    phones:
+      - {label: Call or text, number: "116 000"}
+    hours: 10am-10pm, every day
+    email: 116000@missingpeople.org.uk
+    web: https://www.missingpeople.org.uk/get-help
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.missingpeople.org.uk/get-help
+    note: The page gives 10am-10pm for call, text and chat. Older listings say 24 hours; check before saying "24/7".
+
+  - id: fearless
+    name: Fearless (Crimestoppers youth service) - anonymous reporting
+    group: national
+    level: 3
+    what: Lets young people (and adults) pass on information about crime, including exploitation, county lines, knives and drugs, completely anonymously.
+    ages: 11+ mainly; information on younger children accepted
+    refer: [child, family, school]
+    lead: DSL
+    how: Online form at fearless.org, or Crimestoppers by phone. A child at risk now goes to the front door and the police, not here.
+    phones:
+      - {label: Crimestoppers, number: "0800 555 111"}
+    hours: 24 hours (online form)
+    web: https://www.fearless.org/en/give-info
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://www.fearless.org/en
+    note: The Fearless pages load by script and could not be read; the Crimestoppers number is from search results.
+
+  - id: samaritans
+    name: Samaritans
+    group: national
+    level: 1
+    what: Free 24-hour listening line for anyone who is struggling, including parents and older children. Not a children's service.
+    ages: All ages (mainly adults and teenagers)
+    refer: [family, child]
+    lead: Any staff (signpost)
+    how: Phone free from any phone.
+    phones:
+      - {label: Samaritans, number: "116 123"}
+      - {label: Welsh Language Line, number: "0808 164 0123"}
+    hours: 24 hours, every day
+    web: https://www.samaritans.org/how-we-can-help/contact-samaritan/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.samaritans.org/how-we-can-help/contact-samaritan/
+    note: Samaritans has closed its letter-writing service.
+
+  - id: posh
+    name: Professionals Online Safety Helpline (UK Safer Internet Centre)
+    group: national
+    level: 2
+    what: Free advice and mediation for people who work with children, on online safety problems they face - protecting their professional reputation, online harassment, harmful content about the school.
+    ages: Adults (staff)
+    refer: [school, professional]
+    lead: DSL / Online safety lead
+    how: Email the helpline.
+    email: helpline@saferinternet.org.uk
+    web: https://saferinternet.org.uk/professionals-online-safety-helpline
+    family: false
+    status: checked
+    checked: 2026-12-08
+    source: https://saferinternet.org.uk/professionals-online-safety-helpline
+    note: The page now gives email only (no phone). A child's own nude image online goes to Childline/IWF Report Remove (see N6).
+
+  - id: report-remove
+    name: Report Remove (Childline and Internet Watch Foundation)
+    group: national
+    level: 3
+    what: Lets a young person under 18 report a sexual image or video of themselves online so the IWF can try to remove it. The DSL still follows the school's sharing-nudes guidance.
+    ages: Under 18
+    refer: [child]
+    lead: DSL
+    how: The young person uses Report Remove on the Childline website (they need to verify their age). Childline can support them.
+    hours: Online. IWF usually looks at reports within two working days.
+    web: https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/report-remove/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://www.childline.org.uk/info-advice/bullying-abuse-safety/online-mobile-safety/report-remove/
+
+  - id: nacoa
+    name: Nacoa - National Association for Children of Alcoholics
+    group: national
+    level: 1
+    what: Free, confidential helpline for children affected by a parent's drinking, and for adults worried about them.
+    ages: All ages
+    refer: [child, family, school]
+    lead: Any staff (signpost)
+    how: Phone or email the helpline.
+    phones:
+      - {label: Helpline, number: "0800 358 3456"}
+    email: helpline@nacoa.org.uk
+    web: https://nacoa.org.uk/
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://nacoa.org.uk/
+    note: Opening hours are not on the home page; check before quoting them.
+
+  - id: shelter
+    name: Shelter - emergency housing helpline
+    group: national
+    level: 2
+    what: Free advice for anyone who is homeless, at risk of losing their home, or facing eviction. Professionals have a separate advice service.
+    ages: Families
+    refer: [family, professional]
+    lead: DSL
+    how: Phone. The family's district or city council housing team has the legal duty to help; Shelter advises.
+    phones:
+      - {label: Emergency helpline, number: "0808 800 4444"}
+    hours: Mon-Fri 8am-5pm
+    web: https://england.shelter.org.uk/get_help/helpline
+    family: true
+    status: checked
+    checked: 2026-12-08
+    source: https://england.shelter.org.uk/get_help/helpline
+
+  - id: children-heard-and-seen
+    name: Children Heard and Seen - children with a parent in prison
+    group: national
+    level: 2
+    what: Free support for children and families affected by parental imprisonment - one-to-one and online groups, and advice for schools.
+    ages: 0-18
+    refer: [family, school, professional]
+    lead: DSL / Pastoral lead
+    how: Referral form on the website.
+    web: https://childrenheardandseen.co.uk/
+    family: true
+    status: search
+    checked: 2026-12-08
+    source: https://childrenheardandseen.co.uk/
+    note: The website loads by script and could not be read; contact details not confirmed.
+
+triage:
+  - colour: red
+    question: Is a child in immediate danger, or has a crime just happened?
+    action: Call 999. Then tell a DSL straight away.
+    agencies: [emergency-999]
+  - colour: red
+    question: Do you think a child is being harmed, or is at risk of harm? (abuse, neglect, exploitation, radicalisation, FGM, a disclosure)
+    action: >
+      Tell a DSL now, in person, the same day - before you go home. Write down what you saw
+      or heard, in the child's words, and record it on the school's system. Do not investigate
+      or promise to keep it secret. The DSL decides whether to contact the Front Door.
+    agencies: [front-door, edt, prevent, ceop]
+  - colour: red
+    question: Is the concern about an adult who works or volunteers with children?
+    action: Tell the headteacher (or the chair of governors if it is about the headteacher). They contact the LADO. If you cannot raise it in school, use the NSPCC whistleblowing line.
+    agencies: [lado, nspcc]
+  - colour: amber
+    question: Is the family struggling and needing more help than school can give - but no one is at risk of harm?
+    action: Talk to the DSL. With the family's agreement the school may start a My Plan, signpost to the Family Hub, or request early help. Unsure? The DSL can ring the Professional Advice Line.
+    agencies: [professional-advice-line, early-help-request, family-hubs]
+  - colour: green
+    question: Is it a particular need - learning, wellbeing, health, money, bereavement?
+    action: Use the "What's the need?" table below to find the right service, and talk to the SENCo, DSL or pastoral lead about who makes the contact.
+    agencies: []
+
+needs:
+  - need: Worries about a child's safety
+    first: DSL, same day
+    agencies: [front-door, professional-advice-line, edt, nspcc]
+  - need: Allegation about a member of staff or volunteer
+    first: Headteacher
+    agencies: [lado]
+  - need: Worry, anxiety, low mood
+    first: Mental health lead / class teacher
+    agencies: [oymg, ymm, talkwell, camhs]
+  - need: Self-harm or a mental health crisis
+    first: DSL straight away
+    agencies: [crisis-line, camhs, oymg]
+  - need: Learning or SEND needs
+    first: SENCo
+    agencies: [ats, eps, sendiass, gpcf, ehcp-casework]
+  - need: Possible autism or ADHD
+    first: SENCo
+    agencies: [caaas, ats, sendiass]
+  - need: Speech, language and communication
+    first: SENCo
+    agencies: [slt, ats]
+  - need: Physical, motor or sensory needs
+    first: SENCo
+    agencies: [ot, physio, ats]
+  - need: Health worries (sleep, toileting, weight, medical needs)
+    first: Class teacher / office
+    agencies: [school-nursing, ghes]
+  - need: Poor attendance
+    first: Attendance lead
+    agencies: [eis-attendance, school-nursing, early-help-request]
+  - need: Family under pressure, parenting
+    first: DSL / family support lead
+    agencies: [family-hubs, fis, early-help-request]
+  - need: Child is a young carer
+    first: DSL / pastoral lead
+    agencies: [young-carers]
+  - need: Child in care, previously in care, or living with relatives
+    first: Designated teacher
+    agencies: [virtual-school, kinship]
+  - need: Domestic abuse at home
+    first: DSL same day
+    agencies: [operation-encompass, gdass, front-door, street]
+  - need: Sexual abuse or assault
+    first: DSL straight away
+    agencies: [front-door, hope-house, grasac]
+  - need: Bereavement
+    first: Pastoral lead / headteacher
+    agencies: [cbuk, eps-critical-incidents]
+  - need: Money, food or fuel
+    first: DSL / office
+    agencies: [crf, foodbank, haf, citizens-advice]
+  - need: Homeless or at risk of losing their home
+    first: DSL
+    agencies: [tewkesbury-housing, citizens-advice, front-door]
+  - need: Disabled child needing social care support
+    first: SENCo / DSL
+    agencies: [disabled-childrens-team, sendiass]
+  - need: Extremism or radicalisation
+    first: DSL same day
+    agencies: [prevent]
+  - need: Online abuse or grooming
+    first: DSL same day
+    agencies: [ceop, front-door]
+  - need: Exploitation, county lines or going missing from home
+    first: DSL, same day
+    agencies: [child-exploitation, missing-people, fearless]
+  - need: Living with someone who is not a parent or close relative (private fostering)
+    first: DSL
+    agencies: [private-fostering]
+  - need: Worried about how safeguarding is handled in school (whistleblowing)
+    first: Headteacher (or chair of governors if it is about the headteacher)
+    agencies: [nspcc-whistleblowing, lado]
